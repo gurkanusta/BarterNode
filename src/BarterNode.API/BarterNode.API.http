@@ -1,0 +1,6 @@
+@BarterNode.API_HostAddress = http://localhost:5290
+
+GET {{BarterNode.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

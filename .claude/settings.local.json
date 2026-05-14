@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\pc\\\\Desktop\\\\Obsidian_Cases\\\\knowledge-pipeline-main\" -Recurse -Name)",
+      "Bash(dotnet build *)",
+      "Bash(Start-Process -NoNewWindow -FilePath \"dotnet\" -ArgumentList \"run --project src/BarterNode.API/BarterNode.API.csproj\")",
+      "Bash(curl -s \"http://localhost:5000/api/valuation/gold-price\")",
+      "Bash(dotnet run *)",
+      "Bash(curl -s \"http://localhost:5219/api/valuation/gold-price\")",
+      "Bash(curl -s \"http://localhost:5290/api/valuation/gold-price\")",
+      "Bash(curl -s \"http://localhost:5290/api/valuation/silver-price\")",
+      "Bash(curl -s \"https://www.tcmb.gov.tr/kurlar/today.xml\")",
+      "Bash(curl *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('TRY:', d['xau'].get\\('try'\\)\\); print\\('USD:', d['xau'].get\\('usd'\\)\\)\")",
+      "Bash(taskkill /PID 27776 /F)",
+      "Bash(kill 27776)",
+      "PowerShell(Get-Process *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\projeler\\\\BarterNode\" -Recurse -Directory)",
+      "Bash(Select-Object -First 20 FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\projeler\\\\BarterNode\\\\barternode-web\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "Bash(npm run *)",
+      "Bash(start *)"
+    ]
+  }
+}
